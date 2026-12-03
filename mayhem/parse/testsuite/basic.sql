@@ -1,0 +1,11 @@
+create table t(id int, name char(4), score float);
+create index i on t(id);
+insert into t values(1,"ab",1.5);
+insert into t values(2,"cd",2.5);
+select * from t where id > 1;
+explain select * from t where id > 1;
+update t set score=3.0 where id=1;
+delete from t where id=2;
+select * from t;
+show tables;
+desc t;

@@ -1,0 +1,9 @@
+project: savantenvs/miniob
+target: sql_mvcc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sql_mvcc/testsuite
+cmds:
+  - cmd: /mayhem/sql_mvcc_fuzzer
+    libfuzzer: true
+    timeout: 10

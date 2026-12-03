@@ -1,0 +1,9 @@
+project: savantenvs/miniob
+target: load_data
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/load_data/testsuite
+cmds:
+  - cmd: /mayhem/load_data_fuzzer
+    libfuzzer: true
+    timeout: 10

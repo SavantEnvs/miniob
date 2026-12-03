@@ -1,0 +1,9 @@
+project: savantenvs/miniob
+target: mysql
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mysql/testsuite
+cmds:
+  - cmd: /mayhem/mysql_fuzzer
+    libfuzzer: true
+    timeout: 10

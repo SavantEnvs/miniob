@@ -1,0 +1,9 @@
+project: savantenvs/miniob
+target: ini
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ini/testsuite
+cmds:
+  - cmd: /mayhem/ini_fuzzer
+    libfuzzer: true
+    timeout: 10

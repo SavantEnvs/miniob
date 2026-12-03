@@ -1,0 +1,9 @@
+project: savantenvs/miniob
+target: oblsm_manifest
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/oblsm_manifest/testsuite
+cmds:
+  - cmd: /mayhem/oblsm_manifest_fuzzer
+    libfuzzer: true
+    timeout: 10

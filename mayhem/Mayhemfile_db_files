@@ -1,0 +1,11 @@
+project: savantenvs/miniob
+target: db_files
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/db_files/testsuite
+cmds:
+  - cmd: /mayhem/db_files_fuzzer
+    libfuzzer: true
+    timeout: 30
+    # seeds go up to 41045 bytes (multi-page t.data); the 8192-byte default would truncate them
+    max_length: 65536

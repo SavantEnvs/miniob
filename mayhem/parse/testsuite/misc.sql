@@ -1,0 +1,12 @@
+create table d(id int, dt date, s char(10));
+insert into d values(1,"2024-01-02","hello");
+select * from d where dt > "2023-12-31";
+calc 1+2*3;
+begin;
+insert into d values(2,"2024-02-29","w");
+commit;
+begin;
+delete from d where id=1;
+rollback;
+select * from d;
+drop table d;
